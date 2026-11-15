@@ -8,9 +8,13 @@ tags:
  - User Experience
 excerpt:
     "You don't see enough? Open the workflow instance in full screen mode."
-bpsVersion: 2025.1.1.44
+bpsVersion: 2025.1.1.44, 2026.2.6.22
+last_modified_at: 2026-11-15
 ---
 
+# Updated 2026-11-15
+The full screen mode has been updated for 2026 R2. The new icons are used. There's a dedicated folder in the linked GitHub repository for the updated JS files.
+ 
 # Overview
 Everyone who's transitioning to WEBCON BPS will realize, that it's somehow 'cleaner' but at cost of screen space. It's not easy to find a good solution for every combination as Michał explained in this user voice [WEBCON BPS 2025: Fluent 2 - density setting](https://community.webcon.com/forum/thread/6380/15) Instead of changing everything, I was wondering, whether it would be an alternative to display the form in full screen mode.
 

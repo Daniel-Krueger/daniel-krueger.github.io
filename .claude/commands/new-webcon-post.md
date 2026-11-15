@@ -1,4 +1,4 @@
-Create a draft WEBCON BPS blog post from an existing implementation folder.
+Create a draft WEBCON blog post from an existing implementation folder.
 
 ## Arguments
 $ARGUMENTS
@@ -23,7 +23,7 @@ Save it to `_posts/<YYYY>/<YYYY-MM-DD>-<folder-slug>.md` using today's date.
 ---
 title: "<descriptive title>"
 categories:
-  - WEBCON BPS
+  - WEBCON
   
 tags:
   - <relevant tags inferred from file types and content, e.g. JavaScript, CSS, SQL, Form rules, Item list, User Experience>
@@ -83,8 +83,8 @@ The overview should be short. The benefits should/use of the blog post should be
 One `##` subsection per component found in the folder. Use these subsection names where applicable:
 
 - `## Global business rule` — for `.sql` files
-- `## Global form rule` — for `.js` / `.ts` files used as WEBCON BPS form rules
-- `## HTML field` — for HTML configuration snippets that go into a WEBCON BPS HTML field
+- `## Global form rule` — for `.js` / `.ts` files used as WEBCON form rules
+- `## HTML field` — for HTML configuration snippets that go into a WEBCON HTML field
 - `## Global CSS` — for `.css` files
 
 For each component:
@@ -118,6 +118,6 @@ You can find the files [here](https://github.com/Daniel-Krueger/webcon_snippets/
 
 ### 4. After writing, list what still needs attention
 Output a short follow-up checklist:
-- Replace `[PLACEHOLDER]` in `bpsVersion` with the actual WEBCON BPS version
+- Replace `[PLACEHOLDER]` in `bpsVersion` with the actual WEBCON version
 - Screenshots to add (name each one specifically)
 - Any sections that need more context or that you couldn't fully draft from the code alone

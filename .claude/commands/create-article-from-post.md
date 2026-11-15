@@ -55,7 +55,7 @@ The original post has appeared on daniels-notes.de
 - "If you want to help your users, you can find a solution here: [blog post](BLOG_POST_LINK)."
 
 **Blog post URL format:** `https://daniels-notes.de/posts/YYYY/slug`
-where YYYY is the year and slug is the filename without the leading date (e.g. `_posts/2026/2026-05-10-maintenance-page.md` → `https://daniels-notes.de/posts/2026/maintenance-page`).
+where YYYY is the year and slug is the filename without the leading date, converted to all lowercase (e.g. `_posts/2026/2026-05-10-Maintenance-Page.md` → `https://daniels-notes.de/posts/2026/maintenance-page`).
 
 Additional rules:
 - Plain text with minimal markdown. No Jekyll includes or front matter.
@@ -81,7 +81,7 @@ Rules that must be followed:
 - No emoticons, emoji, or smiley faces.
 - Plain ASCII only. No special Unicode punctuation (no en dash, em dash, curly quotes, ellipsis character).
 - Simple, direct vocabulary. Short sentences.
-- Mention WEBCON BPS by name at least once.
+- Mention WEBCON by name at least once.
 - Do not use the word "hashtag". If referencing a tag, write it normally (e.g. WEBCON, not hashtag#WEBCON).
 
 ### 4. Output

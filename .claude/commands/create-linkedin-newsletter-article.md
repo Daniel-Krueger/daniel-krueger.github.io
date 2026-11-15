@@ -52,8 +52,8 @@ If the post contains a video, add the video link on a separate line below the bl
   [VIDEO_LINK]
 
 **Blog post URL format:** `https://daniels-notes.de/posts/YYYY/slug`
-where YYYY is the year and slug is the filename without the leading date prefix
-(e.g. `_posts/2026/2026-06-14-user-defined-api-part-3.md` -> `https://daniels-notes.de/posts/2026/user-defined-api-part-3`).
+where YYYY is the year and slug is the filename without the leading date prefix, converted to all lowercase
+(e.g. `_posts/2026/2026-06-14-User-Defined-API-Part-3.md` -> `https://daniels-notes.de/posts/2026/user-defined-api-part-3`).
 
 General disclaimer:
 Created with the help of AI from the original post. Investing the time in creating new content is more fulfilling than distributing it. :)
@@ -64,7 +64,7 @@ Created with the help of AI from the original post. Investing the time in creati
 - No hyphens in mid-sentence. Hyphens are allowed only in compound adjectives and list bullets.
 - No emoticons, emoji, or smiley faces.
 - No hashtags.
-- Mention WEBCON BPS by name at least once where applicable.
+- Mention WEBCON by name at least once where applicable.
 - Do not use the word "hashtag".
 - Simple, direct vocabulary. Prefer active voice.
 - No em dashes used as parenthetical separators.

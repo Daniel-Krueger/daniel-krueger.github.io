@@ -10,9 +10,26 @@ tags:
   - Business rules
 excerpt:
     An alternative navigation between a workflow hierarchy using a breadcrumb
-bpsVersion: 2022.1.4.155
-last_modified_at: 2023-07-08
+bpsVersion: 2022.1.4.155, 2026.2.6.22
+last_modified_at: 2026-11-15
 ---
+
+
+# Update 2026-11-15
+The breadcrumb has been updated for WEBCON 2026.2.6.22. I've decided to display the breadcrumb in the banner where the signature is rendered by default. Otherwise we would have lost even more space.
+
+![The breadcrumb replaces the signature in the banner.](/assets/images/posts/2023-04-18-breadcrumb/2026-11-15-18-17-00.png)
+
+{: .notice--info}
+**Info:**
+The links are using the default colors of the theme. There's no need to panic. ;)
+
+I've also added an alternative business rule which uses the build in options to genreate the JSON. This wasn't possible in the first version as the compatibility level of the SQL database didn't support it.
+
+{: .notice--warning}
+**Remark:**
+This may cause a problem if you used the form rule function `SET FORM TITLE – sets the value displayed in place of the signature and in the browser tab/window title.` Instead of using the function you can use the [HTML field definition](/posts/2023/breadcrumb#html-field-definition) 3 to set it.
+
 # Update 2023-07-08
 Check the GitHub files for an updated version. The JavaScript has been made compatible to work with BPS 2022 as well as BPS 2023.
 
