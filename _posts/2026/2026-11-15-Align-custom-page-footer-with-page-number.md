@@ -5,7 +5,7 @@ categories:
 tags:
   - PDF
 excerpt:
-  "When you want to align the footer text with the page number, a little testing is required.."
+  "Tips on how to align a custom footer text with the generated page number of the PDF."
 bpsVersion: 2026.2.3.145
 ---
 
