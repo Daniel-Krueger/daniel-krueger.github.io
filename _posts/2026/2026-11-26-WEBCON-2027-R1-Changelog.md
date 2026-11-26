@@ -59,15 +59,15 @@ There's some kind of tutorial, but there's no link in the change log.
 > The Designer Studio Academy module has been added to Designer Studio, providing interactive training on the basics of using the tool and building business applications.
 
 If you haven't noticed them, WEBCON published a few Sneak Peeks on the community site.
-[\[WEBCON 2027 Sneak Peek\] Designer Studio Goes Web](https://community.webcon.com/posts/post/designer-studio-goes-web/669/3)
-[\[WEBCON 2027 Sneak Peek\] Build Without Boundaries](https://community.webcon.com/posts/post/build-without-boundaries/670/3)
-[\[WEBCON 2027 Sneak Peek\] Designer Studio Migration: What to Know](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-from-legacy-designer-studio-to-the-web/672/3)
-[\[WEBCON 2027 Sneak Peek\] The New Designer Studio, Built Around How You Work: A First Look at the New Interface](https://community.webcon.com/posts/post/the-new-designer-studio-built-around-how-you-work-a-first-look-at-the-new-interface/673/3)
-[\[WEBCON 2027 Sneak Peek\] Drag. Drop. See It: Form Design Without the Guesswork](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-drag-drop-see-it-form-design-without-the-guesswork/675/3)
-[\[WEBCON 2027 Sneak Peek\] More Room to Build: Multiple Windows, Full-View Focus](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-more-roo)
-[\[WEBCON 2027 Sneak Peek\] From Browser to AI: Extending Your Apps with MCP](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-from-browser-to-ai-extending-your-apps-with-mcp/680/3)
-[\[WEBCON 2027 Sneak Peek\] One Workflow, Two Designers: Collaboration Without the Guesswork](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-one-workflow-two-designers-collaboration-without-the-guesswork/679/3)
-[\[WEBCON 2027 Sneak Peek\] From First Edit to Publish: Every Change Under Control](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-from-first-edit-to-publish-every-change-under-control/678/3)
+- [\[WEBCON 2027 Sneak Peek\] Designer Studio Goes Web](https://community.webcon.com/posts/post/designer-studio-goes-web/669/3)
+- [\[WEBCON 2027 Sneak Peek\] Build Without Boundaries](https://community.webcon.com/posts/post/build-without-boundaries/670/3)
+- [\[WEBCON 2027 Sneak Peek\] Designer Studio Migration: What to Know](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-from-legacy-designer-studio-to-the-web/672/3)
+- [\[WEBCON 2027 Sneak Peek\] The New Designer Studio, Built Around How You Work: A First Look at the New Interface](https://community.webcon.com/posts/post/the-new-designer-studio-built-around-how-you-work-a-first-look-at-the-new-interface/673/3)
+- [\[WEBCON 2027 Sneak Peek\] Drag. Drop. See It: Form Design Without the Guesswork](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-drag-drop-see-it-form-design-without-the-guesswork/675/3)
+- [\[WEBCON 2027 Sneak Peek\] More Room to Build: Multiple Windows, Full-View Focus](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-more-roo)
+- [\[WEBCON 2027 Sneak Peek\] From Browser to AI: Extending Your Apps with MCP](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-from-browser-to-ai-extending-your-apps-with-mcp/680/3)
+- [\[WEBCON 2027 Sneak Peek\] One Workflow, Two Designers: Collaboration Without the Guesswork](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-one-workflow-two-designers-collaboration-without-the-guesswork/679/3)
+- [\[WEBCON 2027 Sneak Peek\] From First Edit to Publish: Every Change Under Control](https://community.webcon.com/posts/post/webcon-2027-sneak-peek-from-first-edit-to-publish-every-change-under-control/678/3)
 
 ## * Removed / retired features, ouch
 Most important are the features which won't be moved to the web and therefore will be gone in the 2028 release. I've marked those, which will probably be a pain.
