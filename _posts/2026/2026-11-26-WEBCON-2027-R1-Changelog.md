@@ -71,6 +71,7 @@ If you haven't noticed them, WEBCON published a few Sneak Peeks on the community
 
 ## * Removed / retired features, ouch
 Most important are the features which won't be moved to the web and therefore will be gone in the 2028 release. I've marked those, which will probably be a pain.
+
 | Feature | What happens next | Alternative |
 |---|---|---|
 | *SharePoint data sources* | Retired | No replacement. |
@@ -87,6 +88,9 @@ Most important are the features which won't be moved to the web and therefore wi
 | Configuration of services and their reports | Moved outside Designer Studio | A separate administration application. |
 | License management and activation | Moved outside Designer Studio | License activation in the installer and license updates in the administration section of Portal. |
 | Configuration of the application presentation layer: menu, start buttons, dashboards, reports | Moved outside Designer Studio | These areas will be configured exclusively in Portal. |
+
+
+Btw. these are not part of the [Platform Compatibility Roadmap](https://community.webcon.com/posts/post/platform-compatibility-roadmap/236/10) (yet).
 
 ## MCP server
 This was already announced during the WEBCON DAY, one side effect of the new Designer Studio will be that it is the base for creating/modifying processes with AI.
