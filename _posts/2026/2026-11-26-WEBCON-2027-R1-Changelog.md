@@ -156,6 +156,15 @@ Ok, there will be less need to refactor the source code, but there's no word whe
 > Existing SDK methods will no longer be modified, and new functionality will be introduced by adding new methods or overloads.
 > The distribution of Visual Studio project templates and the NuGet package has also been changed. Instead of creating separate templates and packages for each major WEBCON version, they will be continuously updated.
 
+But before we will be able to make use of it, we need to got through the SDK migration file once again
+https://community.webcon.com/community/public/uploads/editor/SDK_Migration_2027_1.pdf
+
+##  Declaring plugin permissions (consents) 
+That's something I have to play around with, to really understand it.
+
+> The package manifest can now declare what a plugin needs access to, e.g. reading workflow instances, sending data outside the system, or executing SQL queries on the WEBCON database. Permissions are listed in the consents node of each plugin in the extensions list. Permissions with the sensitive or privileged protection level also require a justification for the administrator (reason) – without it, the package will be rejected during upload. 
+> In version 2027.1, the declaration is not mandatory – a package without the consents node is uploaded as before, and permissions are not checked while the plugin is running. However, it is recommended to complete them already during migration, since declaring permissions will become mandatory in future versions. Permissions can be completed automatically based on the plugin code – using the "Consents" button in the WEBCON SDK Tools window.
+
 ## * Clearing historical values
 That's nice. :)
 >Extended the plugin module with the ability to clear historical data of a specified workflow instance. The new methods allow historical values of selected form fields, including the Comments field, and Item list columns to be removed or replaced. For text fields, a replacement value, including null, can be specified, while values of other field types can only be cleared. The extension also enables attachments to be removed together with their history or only the historical file content to be cleared.
